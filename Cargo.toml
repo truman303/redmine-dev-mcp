@@ -5,6 +5,7 @@ edition = "2024"
 # let-chains in client.rs
 rust-version = "1.88"
 description = "Token-cheap MCP server for Redmine"
+license = "MIT"
 
 [dependencies]
 reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "rustls-tls-native-roots", "system-proxy"] }
